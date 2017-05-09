@@ -1,4 +1,4 @@
-# Wiki regroupant un ensemble de liens permettant la compréhension du développement de cette API
+Wiki regroupant un ensemble de liens permettant la compréhension du développement de cette API
 
 ### Développement de l'API sous Node.js avec base de données MongoDB
 
